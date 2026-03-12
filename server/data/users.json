@@ -1,0 +1,10 @@
+[
+  {
+    "id": "admin-001",
+    "name": "Shop Admin",
+    "email": "admin@vino.com",
+    "passwordHash": "$2a$12$jE2QrSeRPoEx/aQv4dNmGORspfcSKgekGIRWW5EbIjb0.n2qAjecC",
+    "role": "admin",
+    "createdAt": "2026-03-12T11:46:53.613Z"
+  }
+]

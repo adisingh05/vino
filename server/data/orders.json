@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ORD-96A46561",
+    "userId": "admin-001",
+    "customerName": "Shop Admin",
+    "customerEmail": "admin@vino.com",
+    "items": [
+      {
+        "productId": "p2",
+        "brand": "Cloudy Bay",
+        "name": "Sauvignon Blanc",
+        "price": 35,
+        "quantity": 1,
+        "image": "/assets/white.png"
+      }
+    ],
+    "shipping": {
+      "name": "Aditya Singh",
+      "phone": "07079298223",
+      "address": "JSSATE, Boys hostel",
+      "city": "BENGALURU",
+      "zip": "560060"
+    },
+    "total": 35,
+    "status": "cancelled",
+    "ageVerified": true,
+    "createdAt": "2026-03-12T12:15:30.291Z"
+  }
+]
