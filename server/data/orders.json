@@ -25,5 +25,40 @@
     "status": "cancelled",
     "ageVerified": true,
     "createdAt": "2026-03-12T12:15:30.291Z"
+  },
+  {
+    "id": "ORD-9A6737BE",
+    "userId": "admin-001",
+    "customerName": "Shop Admin",
+    "customerEmail": "admin@vino.com",
+    "items": [
+      {
+        "productId": "p1",
+        "brand": "Château Margaux",
+        "name": "Premier Grand Cru Classé",
+        "price": 850,
+        "quantity": 1,
+        "image": "/assets/red.png"
+      },
+      {
+        "productId": "p11",
+        "brand": "Macallan",
+        "name": "12 Year Double Cask",
+        "price": 80,
+        "quantity": 1,
+        "image": "/assets/red.png"
+      }
+    ],
+    "shipping": {
+      "name": "Aditya Singh",
+      "phone": "07079298223",
+      "address": "JSSATE, Boys hostel",
+      "city": "BENGALURU",
+      "zip": "560060"
+    },
+    "total": 930,
+    "status": "pending",
+    "ageVerified": true,
+    "createdAt": "2026-03-12T19:22:39.712Z"
   }
 ]
