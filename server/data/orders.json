@@ -60,5 +60,32 @@
     "status": "pending",
     "ageVerified": true,
     "createdAt": "2026-03-12T19:22:39.712Z"
+  },
+  {
+    "id": "ORD-118B8D82",
+    "userId": "f28c9e48-14bf-420e-9400-6ee2347d4ebd",
+    "customerName": "kandoi koila",
+    "customerEmail": "singhaditya51004@gmail.com",
+    "items": [
+      {
+        "productId": "p1",
+        "brand": "Château Margaux",
+        "name": "Premier Grand Cru Classé",
+        "price": 850,
+        "quantity": 1,
+        "image": "/assets/red.png"
+      }
+    ],
+    "shipping": {
+      "name": "Aditya Singh",
+      "phone": "07079298223",
+      "address": "JSSATE, Boys hostel",
+      "city": "BENGALURU",
+      "zip": "560060"
+    },
+    "total": 850,
+    "status": "pending",
+    "ageVerified": true,
+    "createdAt": "2026-04-12T09:29:39.093Z"
   }
 ]

@@ -6,5 +6,13 @@
     "passwordHash": "$2a$12$jE2QrSeRPoEx/aQv4dNmGORspfcSKgekGIRWW5EbIjb0.n2qAjecC",
     "role": "admin",
     "createdAt": "2026-03-12T11:46:53.613Z"
+  },
+  {
+    "id": "f28c9e48-14bf-420e-9400-6ee2347d4ebd",
+    "name": "kandoi koila",
+    "email": "singhaditya51004@gmail.com",
+    "passwordHash": "$2a$12$EbSdONV/Q9lN.dOq0AwU8.QV08t42snNaBdnbzrRK0yHKmW7ayx92",
+    "role": "customer",
+    "createdAt": "2026-04-12T09:28:02.770Z"
   }
 ]

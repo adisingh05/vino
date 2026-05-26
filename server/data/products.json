@@ -14,7 +14,7 @@
     "texture": "Velvety and full-bodied",
     "image": "/assets/red.png",
     "description": "A legendary Bordeaux wine known for its elegance and complexity.",
-    "stock": 7,
+    "stock": 6,
     "featured": true,
     "year": 2015,
     "origin": "Bordeaux, France",
