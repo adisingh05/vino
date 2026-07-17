@@ -1,4 +1,5 @@
 import { useState, useEffect, useCallback } from "react";
+import "./AdminDashboard.css";
 import { useAuth } from "../context/AuthContext";
 import { useNavigate } from "react-router-dom";
 import { api } from "../api";
@@ -150,7 +151,7 @@ export default function AdminDashboard({ toast }) {
   };
 
   if (authLoading || loading)
-    return <div className="admin-loading">Loading...</div>;
+    return <div className="admin-loading"><div className="spinner"></div></div>;
   if (!user || user.role !== "admin") return null;
 
   return (
